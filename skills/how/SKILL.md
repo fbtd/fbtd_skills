@@ -6,7 +6,9 @@ disable-model-invocation: true
 
 # How
 
-Apply the rules form the `/me` skill and the ones below.
+Enter **how-mode**: Apply the rules form the `/me` skill and the ones below.
+
+Do not leave **how-mode** until the user explicitly asks, or the session ends.
 
 ## Rules
 
